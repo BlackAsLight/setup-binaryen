@@ -34,7 +34,7 @@ runs:
         else
           if [ "$VERSION" = 'latest' ]; then
             VERSION=$(gh api repos/WebAssembly/binaryen/releases/latest \
-              --jq '.name')
+              --jq '.tag_name')
             echo -e "\033[36mLatest Version: $VERSION\033[0m"
           else
             echo -e "\033[36mProvided Version: $VERSION\033[0m"
